@@ -13,9 +13,9 @@ let client = new SLHClient(connection);
 client.EvalAddEventHandler('Avatars.ViewerEffectPointAt', async (sender, args) => {
     if(args.TargetID == NULL_KEY)
         return;
-    var avatars = await client.Eval('GetAllAvatars');
-    var source_avatar = Enumerable.from(avatars).first(a => a.ID == args.SourceID);
-    var target_object = await client.Eval('RequestObjectPropertiesFamily', args.TargetID);
+    let avatars = await client.Eval('GetAllAvatars');
+    let source_avatar = Enumerable.from(avatars).first(a => a.ID == args.SourceID);
+    let target_object = await client.Eval('RequestObjectPropertiesFamily', args.TargetID);
     client.Eval('Say', source_avatar.Name + " selected object \"" + target_object.Name + "\"");
 });
 })()
