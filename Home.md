@@ -1,4 +1,4 @@
-SLH is a client application compatible with Second Life and OpenSim that exposes a remote interface to allow remote execution of program instructions. A separate process can connect to SLH to make requests and subscribe event handlers via bidirectional JSON-RPC methods over a WebSocket connection.
+SLH is a client application compatible with Second Life and OpenSim that exposes a remote interface to allow remote avatar scripting capability. A separate process can control SLH in order to make requests to the client and subscribe handlers to events via bidirectional JSON-RPC methods over a WebSocket connection.
 
 When SLH runs with the `StandaloneAddress` argument set (e.g. `localhost:5757`), navigating there will present you with a basic standalone web interface.
 
